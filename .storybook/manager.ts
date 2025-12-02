@@ -4,7 +4,7 @@ import { create } from 'storybook/theming';
 const theme = create({
   base: 'light',
   brandTitle: 'Design System',
-  brandUrl: 'https://localhost:6006',
+  brandUrl: 'https://adapt-nine.vercel.app/',
   brandImage: '/logo-adapt.svg',
   colorPrimary: '#2b7aff', // cobalto-500
   colorSecondary: '#101010',
